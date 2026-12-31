@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TON 618 Vault</title>
+<meta name="claude:search" content="Website of TON 618, an Obsidian vault for Roblox Studio and Blender with 450,312 notes that Claude reads. A live 3D black hole and galaxy fill the page: one star per note, coloured by subject. Visitors light up subjects, try sample requests, compare the Free, Premium and Premium Plus versions, and read how to install it. English and French landing page.">
+<meta name="description" content="The Obsidian vault for Roblox and Blender: 450,312 notes orbiting a black hole, read by Claude to build what you ask.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0911">
+<meta property="og:title" content="TON 618 Vault">
+<meta property="og:description" content="450,312 notes orbit one black hole. Claude reads the ones your project needs.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="names" aria-hidden="true"></div>
+
+<header>
+  <a class="brand" href="#top" aria-label="TON 618"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#mark"/></svg>TON 618</a>
+  <nav>
+    <a href="#subjects" data-t="nav1">Subjects</a>
+    <a href="#ask" data-t="nav2">See it work</a>
+    <a href="#versions" data-t="nav3">Versions</a>
+    <a href="#app" data-t="nav4">The app</a>
+  </nav>
+  <button id="lang" type="button" aria-label="Passer le site en français">FR</button>
+  <a class="btn small" href="https://discord.gg/j2gpm2B7XA" data-t="cta">Get your free key</a>
+</header>
+
+<main id="main">
+<section id="top" class="hero" data-cam="58,38,18,0,.3,-5,1" data-m="74,42,18,0,.3,-6,.95">
+  <div class="foot">
+    <h1>TON 618</h1>
+    <div class="row">
+      <p class="lead" data-t="lead">The best Obsidian vault for Roblox and Blender. 450,312 notes orbit one black hole, and Claude reads the ones your project needs.</p>
+      <div class="acts">
+        <a class="btn" href="https://discord.gg/j2gpm2B7XA" data-t="cta">Get your free key</a>
+        <a class="btn ghost" href="#subjects" data-t="look">Fly into it</a>
+      </div>
+    </div>
+    <p class="fine" id="live"></p>
+  </div>
+</section>
+
+<section id="subjects" class="split" data-cam="62,64,60,.34,0,0,1" data-m="96,60,60,0,.52,0,.9">
+  <div class="col">
+    <h2 data-t="subT">Every star is a note.</h2>
+    <p data-t="subP">Each colour is a subject, and each arm is as full as its subject. Choose one to light it up.</p>
+    <ul id="list"></ul>
+  </div>
+</section>
+
+<section id="ask" class="split right" data-cam="33,24,118,-.36,.04,8,1" data-m="58,30,118,0,.52,8,.9">
+  <div class="col">
+    <h2 data-t="askT">Ask in your own words. Watch the notes fall in.</h2>
+    <p data-t="askP">You never pick a file. Claude searches the vault, opens the few notes that fit, and starts building.</p>
+    <div id="asks" role="group"></div>
+    <div id="route" aria-live="polite"></div>
+    <p class="fine" data-t="askF">Examples. The skills and the titles are really in the vault.</p>
+  </div>
+</section>
+
+<section id="horizon" class="wide" data-cam="15.5,6.5,200,.05,.08,-11,.95" data-m="27,8,200,0,.3,-11,.9">
+  <div class="pair">
+    <h2 data-t="horT">You explore. Claude reads.</h2>
+    <p data-t="horP">In Obsidian you fly around the black hole, browse the subjects and search every title. The text of each note stays on our service, and only your Claude opens it, to make what you asked for.</p>
+  </div>
+</section>
+
+<section id="inside" data-cam="92,24,262,.4,.24,14,.55" data-m="110,24,262,0,.3,14,.4">
+  <div class="col full">
+    <h2 data-t="insT">What sits at the centre</h2>
+    <dl id="facts"></dl>
+  </div>
+</section>
+
+<section id="versions" class="center" data-cam="78,52,320,0,.2,0,.95" data-m="110,55,320,0,.42,0,.9">
+  <div class="gap"></div>
+  <div class="col full">
+    <div class="pair">
+      <h2 data-t="verT">Choose the size of your galaxy.</h2>
+      <p data-t="verP">Every version has all the skills, all the guides, the full interface and every update. Only the library grows. Pick one and watch the sky.</p>
+    </div>
+    <div id="tiers" role="radiogroup"></div>
+  </div>
+</section>
+
+<section id="app" class="wide low" data-cam="17.5,9,410,-.12,.2,13,1" data-m="30,10,410,0,.34,13,.95">
+  <div class="pair">
+    <h2 data-t="appT">Next, TON 618 becomes an app.</h2>
+    <div>
+      <p data-t="appP">Same black hole, same notes, its own window. It is in the making. Members of the Discord server will hear about it first.</p>
+      <a class="btn ghost" href="https://discord.gg/j2gpm2B7XA" data-t="appC">Follow it on Discord</a>
+    </div>
+  </div>
+</section>
+
+<section id="start" data-cam="96,30,470,.55,-.1,-10,.5" data-m="110,30,470,0,.3,-10,.4">
+  <div class="two">
+    <div>
+      <h2 data-t="insH">Running in a few minutes</h2>
+      <ol id="steps"></ol>
+    </div>
+    <div>
+      <h2 data-t="faqH">Questions</h2>
+      <div id="faq"></div>
+    </div>
+  </div>
+</section>
+
+<section id="end" data-cam="60,11,560,0,0,-7,1" data-m="60,11,560,0,0,-7,.5">
+  <p class="lead" data-t="endP">The free version is 70,342 notes, with no time limit and no payment details.</p>
+  <a class="btn" href="https://discord.gg/j2gpm2B7XA" data-t="cta">Get your free key</a>
+  <div class="mark" aria-hidden="true"><span>T</span><i id="slot"></i><span>N</span><b></b><span>6</span><span>1</span><span>8</span></div>
+</section>
+</main>
+
+<footer>
+  <p data-t="ind">TON 618 Vault is an independent project, not made by Obsidian, Roblox, the Blender Foundation or Anthropic.</p>
+  <p><a href="https://discord.gg/j2gpm2B7XA">Discord</a><a href="https://github.com/Yekixe/ton-618-vault">GitHub</a><span>© 2026 Yekixe</span></p>
+</footer>
+
+<svg style="display:none"><symbol id="mark" viewBox="0 0 40 40"><g transform="rotate(-16 20 20)"><ellipse cx="20" cy="20" rx="19" ry="6.4" fill="none" stroke="#ff8a3c" stroke-width="2"/><circle cx="20" cy="20" r="10.4" fill="#0a0911" stroke="#ffe2b4" stroke-width="2.4"/><path d="M1 20a19 6.4 0 0 0 38 0" fill="none" stroke="#ffc27a" stroke-width="2.6"/></g></symbol></svg>
+<script src="galaxy.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
